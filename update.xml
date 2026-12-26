@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
     <version>1.1.2.0</version>
-    <url>https://github.com/thuongit2025-pixel/MKIT-PrintStation-Config/releases/download/V1.1.2/MKIT_PrintStation.zip</url>
-    <changelog>https://github.com/thuongit2025-pixel/MKIT-PrintStation-Config/releases/tag/V1.1.2/MKIT_PrintStation.zip</changelog>
+    <url>https://github.com/thuongit2025-pixel/MKIT-PrintStation-Config/releases/download/v1.1.3/MKIT_PrintStation.zip</url>
+    <changelog>https://github.com/thuongit2025-pixel/MKIT-PrintStation-Config/releases/tag/v1.1.3/MKIT_PrintStation.zip</changelog>
     <mandatory>false</mandatory>
 </item>
